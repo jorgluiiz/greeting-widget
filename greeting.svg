@@ -1,0 +1,26 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     width="700" height="115"
+     viewBox="0 0 700 115">
+  <style>
+    .title {
+      font-family: Arial, sans-serif;
+      font-size: 32px;
+      font-weight: 700;
+      fill: #ffffff;
+    }
+    .message {
+      font-family: Arial, sans-serif;
+      font-size: 19px;
+      fill: #b8b8b8;
+    }
+    .date {
+      font-family: Arial, sans-serif;
+      font-size: 17px;
+      fill: #929292;
+    }
+  </style>
+  <text x="0" y="37" class="title">Boa tarde, Jorge!</text>
+  <text x="0" y="69" class="message">Bom treino 🏴</text>
+  <text x="0" y="101" class="date">3 de dezembro de 2026</text>
+</svg>
